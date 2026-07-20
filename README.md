@@ -157,21 +157,10 @@ Harmony-Music-Player/
 
 # 📸 Screenshots
 
-```
-Add screenshots here
+<img width="1917" height="1077" alt="image" src="https://github.com/user-attachments/assets/0b48845d-577d-4e16-a554-365c630c8c9b" />
+<img width="877" height="851" alt="image" src="https://github.com/user-attachments/assets/03eaa036-d478-4768-9f6c-2ea31efa217f" />
 
-Home Page
 
-Player Interface
-
-Playlist
-
-Volume Controls
-
-Mobile View
-```
-
----
 
 # 🚀 Installation
 
